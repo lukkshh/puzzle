@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="/index.js" defer></script>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <button
+      onclick="shuffle()"
+      style="padding: 4px; margin-bottom: 20px; cursor: pointer"
+    >
+      Shuffle
+    </button>
+    <form id="form" action="" enctype="multipart/form-data">
+      <input id="image_input" type="file" />
+    </form>
+    <div id="game">
+      <img
+        draggable="true"
+        ondragstart="drag(event)"
+        ondrop="drop(event)"
+        ondragover="allowDrop(event)"
+        class="img"
+        id="img1"
+      />
+
+      <img
+        draggable="true"
+        ondragstart="drag(event)"
+        ondrop="drop(event)"
+        ondragover="allowDrop(event)"
+        class="img"
+        id="img2"
+      />
+
+      <img
+        draggable="true"
+        ondragstart="drag(event)"
+        ondrop="drop(event)"
+        ondragover="allowDrop(event)"
+        class="img"
+        id="img3"
+      />
+
+      <img
+        draggable="true"
+        ondragstart="drag(event)"
+        ondrop="drop(event)"
+        ondragover="allowDrop(event)"
+        class="img"
+        id="img4"
+      />
+
+      <img
+        draggable="true"
+        ondragstart="drag(event)"
+        ondrop="drop(event)"
+        ondragover="allowDrop(event)"
+        class="img"
+        id="img5"
+      />
+
+      <img
+        draggable="true"
+        ondragstart="drag(event)"
+        ondrop="drop(event)"
+        ondragover="allowDrop(event)"
+        class="img"
+        id="img6"
+      />
+
+      <img
+        draggable="true"
+        ondragstart="drag(event)"
+        ondrop="drop(event)"
+        ondragover="allowDrop(event)"
+        class="img"
+        style="z-index: 1"
+        id="img7"
+        data-id="0"
+        src=""
+        alt=""
+      />
+
+      <img
+        draggable="true"
+        ondragstart="drag(event)"
+        ondrop="drop(event)"
+        ondragover="allowDrop(event)"
+        class="img"
+        style="z-index: 1"
+        id="img8"
+        data-id="0"
+        src=""
+        alt=""
+      />
+
+      <img
+        draggable="true"
+        ondragstart="drag(event)"
+        ondrop="drop(event)"
+        ondragover="allowDrop(event)"
+        class="img"
+        style="z-index: 1"
+        id="img9"
+        data-id="0"
+        src=""
+        alt=""
+      />
+    </div>
+  </body>
+</html>
